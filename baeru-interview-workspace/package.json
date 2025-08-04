@@ -1,0 +1,17 @@
+{
+  "name": "baeru-interview",
+  "version": "1.0.0",
+  "description": "Live‑coding workspace for Baeru interview",
+  "main": "bad_node_app.js",
+  "scripts": {
+    "start": "node bad_node_app.js",
+    "dev": "nodemon bad_node_app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongodb": "^5.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
