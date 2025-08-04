@@ -1,0 +1,2 @@
+language = "nodejs"
+run = "npm install && nodemon bad_node_app.js"
