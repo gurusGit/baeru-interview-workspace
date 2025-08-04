@@ -1,2 +1,10 @@
+# .replit  (TOML syntax)
 language = "nodejs"
-run = "npm install && nodemon bad_node_app.js"
+entrypoint = "bad_node_app.js"
+
+# Replit will run this every time you press the green ▶ button
+run = ["bash", "-c", "npm install && npx nodemon bad_node_app.js"]
+
+# Optional: speed up cold start by caching node_modules
+[nix]
+channel = "stable"
